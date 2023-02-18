@@ -1,1 +1,5 @@
-Welcome to the Classification_nutrient-deficiencies_of_rice_plants_from-leaves_using_deep_learning wiki!
+## สมาชิก
+
+### 1. เอกชัย  ฉัตรพงศ์เลอเลิศ 6509035199
+
+### 2. วรพล   ทองมุก        6509035025
